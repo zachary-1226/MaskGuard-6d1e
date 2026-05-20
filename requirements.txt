@@ -1,0 +1,8 @@
+Django==4.0.3
+Pillow
+aiohttp~=3.8.1
+opencv-python~=4.5.5.64
+imutils~=0.5.3
+numpy~=1.23.0
+tensorflow~=2.8.0
+python-decouple
